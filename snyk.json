@@ -1,13 +1,13 @@
 {
-    "version": "1.1309.0",
-    "url":  "https://downloads.snyk.io/cli/v1.1309.0/snyk-win.exe?utm_source=SCOOP#/snyk-win.exe",
+    "version": "1.1309.1",
+    "url":  "https://downloads.snyk.io/cli/v1.1309.1/snyk-win.exe?utm_source=SCOOP#/snyk-win.exe",
     "bin": [
         [
           "snyk-win.exe",
           "snyk"
         ]
     ],
-    "hash": "659f2bb5e86a2f72e0ec880eab57b841b251fe58ef18a50733ed86c705f14cf1",
+    "hash": "a9e5124a5b97484280d9f84891d331eb01f08b94d2ab4868ceda9a96a3d16627",
     "homepage": "https://github.com/snyk/snyk",
     "description": "Find & fix known vulnerabilities in open-source dependencies",
     "license": "Apache-2.0"
